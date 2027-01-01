@@ -1,6 +1,18 @@
 # SDR casero
 
 La idea es armar un receptor de radio definido por software (SDR) casero, para entender como funcionan las distintas partes del mismo. 
+
+## Especificaciones del diseño
+
+| Parámetro | Valor |
+| --- | --- |
+| Frecuencia máxima de muestreo | 32 MSPS por canal |
+| Resolución | 8 bits |
+| Ancho de banda teórico | 32 MHz |
+| Rango dinámico esperable | entre 48 y 60 dB |
+| Ganancia total estimada | 38 dB |
+| Señal de entrada para variar salida en 3 cuentas (pico a pico) | -66 dBm (104 µV sobre 50 Ω) |
+
 ![Diagrama en bloques del receptor](diagrama.drawio.png)
 
 ![Conexiones](sdr-connections.jpg)
