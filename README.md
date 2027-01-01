@@ -1,8 +1,9 @@
 # SDR casero
 
-La idea es armar un receptor de radio definido por software (SDR) casero, para entender como funcionan las distintas partes del mismo. El diseño es modular, cada parte se debería poder probar por separado.
-
+La idea es armar un receptor de radio definido por software (SDR) casero, para entender como funcionan las distintas partes del mismo. 
 ![Diagrama en bloques del receptor](diagrama.drawio.png)
+
+![Conexiones](sdr-connections.jpg)
 
 ## Placa de pruebas de radiofrecuencia
 
@@ -31,3 +32,21 @@ Las salidas de los mezcladores van a las entradas IN1 e IN2 de la placa de conve
 La elección de los componentes se hizo pensando en la disponibilidad local y el costo. Hasta ahora la casa de componentes que más tenía este estilo de componentes rápidos para RF es [Dicomse](https://icsargentina.com.ar/), en Parque Chacabuco, CABA.
 
 Todavía no se eligieron los componentes para la etapa de filtrado.
+
+## Costo estimado
+
+Para armar un receptor el costo estimado es de menos de **100 USD**. A esto hay que agregarle algo que procese las muestras. Los precios son orientativos.
+
+| Componente | Cantidad | Precio unitario (USD) | Subtotal (USD) |
+| --- | ---: | ---: | ---: |
+| PCBs | 2 | 3 | 6 |
+| Componentes para dos redes de filtrado | X | 5 | 5 |
+| [Módulo LNA](https://www.mercadolibre.com.ar/amplificador-rf-bajo-ruido-lna-20db-5-6000-mhz-5v/p/MLA2087864231) | 1 | 6.25 | 6.25 |
+| [Mezclador AD831](https://www.mercadolibre.com.ar/transductor-de-alta-frecuencia-ad831-modulo-mezclador-rf-b/p/MLA2057919487) | 2 | 15 | 30 |
+| [Módulo Si5351a](https://www.adafruit.com/product/2045) | 1 | 5 | 5 |
+| [Opamp OPA2354](https://icsargentina.com.ar/producto/3cfdd756-0411-48f2-9411-19f2f63c715a) | 2 | 7 | 14 |
+| [ADC AD9280](https://icsargentina.com.ar/producto/406911c8-f8a0-41d1-8969-d88757437a1f) | 2 | 7 | 14 |
+| Cable RG316 | 1 | 6 | 6 |
+| Componentes pasivos y tiras de pines | 1 | 5 | 5 |
+| FPGA o Pi Pico 2 | ? | ? | ? |
+| **Total estimado** | | | **91.25** |
